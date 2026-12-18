@@ -1,0 +1,1028 @@
+[
+ {
+  "id": 1,
+  "name_ar": "الفاتحة",
+  "name_en": "Al-Fatihah",
+  "ayahs": 7,
+  "type": "makki",
+  "file": "001.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/001.mp3"
+ },
+ {
+  "id": 2,
+  "name_ar": "البقرة",
+  "name_en": "Al-Baqarah",
+  "ayahs": 286,
+  "type": "madani",
+  "file": "002.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/002.mp3"
+ },
+ {
+  "id": 3,
+  "name_ar": "آل عمران",
+  "name_en": "Aal-E-Imran",
+  "ayahs": 200,
+  "type": "madani",
+  "file": "003.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/003.mp3"
+ },
+ {
+  "id": 4,
+  "name_ar": "النساء",
+  "name_en": "An-Nisa",
+  "ayahs": 176,
+  "type": "madani",
+  "file": "004.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/004.mp3"
+ },
+ {
+  "id": 5,
+  "name_ar": "المائدة",
+  "name_en": "Al-Ma'idah",
+  "ayahs": 120,
+  "type": "madani",
+  "file": "005.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/005.mp3"
+ },
+ {
+  "id": 6,
+  "name_ar": "الأنعام",
+  "name_en": "Al-An'am",
+  "ayahs": 165,
+  "type": "makki",
+  "file": "006.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/006.mp3"
+ },
+ {
+  "id": 7,
+  "name_ar": "الأعراف",
+  "name_en": "Al-A'raf",
+  "ayahs": 206,
+  "type": "makki",
+  "file": "007.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/007.mp3"
+ },
+ {
+  "id": 8,
+  "name_ar": "الأنفال",
+  "name_en": "Al-Anfal",
+  "ayahs": 75,
+  "type": "madani",
+  "file": "008.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/008.mp3"
+ },
+ {
+  "id": 9,
+  "name_ar": "التوبة",
+  "name_en": "At-Tawbah",
+  "ayahs": 129,
+  "type": "madani",
+  "file": "009.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/009.mp3"
+ },
+ {
+  "id": 10,
+  "name_ar": "يونس",
+  "name_en": "Yunus",
+  "ayahs": 109,
+  "type": "makki",
+  "file": "010.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/010.mp3"
+ },
+ {
+  "id": 11,
+  "name_ar": "هود",
+  "name_en": "Hud",
+  "ayahs": 123,
+  "type": "makki",
+  "file": "011.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/011.mp3"
+ },
+ {
+  "id": 12,
+  "name_ar": "يوسف",
+  "name_en": "Yusuf",
+  "ayahs": 111,
+  "type": "makki",
+  "file": "012.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/012.mp3"
+ },
+ {
+  "id": 13,
+  "name_ar": "الرعد",
+  "name_en": "Ar-Ra'd",
+  "ayahs": 43,
+  "type": "madani",
+  "file": "013.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/013.mp3"
+ },
+ {
+  "id": 14,
+  "name_ar": "إبراهيم",
+  "name_en": "Ibrahim",
+  "ayahs": 52,
+  "type": "makki",
+  "file": "014.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/014.mp3"
+ },
+ {
+  "id": 15,
+  "name_ar": "الحجر",
+  "name_en": "Al-Hijr",
+  "ayahs": 99,
+  "type": "makki",
+  "file": "015.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/015.mp3"
+ },
+ {
+  "id": 16,
+  "name_ar": "النحل",
+  "name_en": "An-Nahl",
+  "ayahs": 128,
+  "type": "makki",
+  "file": "016.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/016.mp3"
+ },
+ {
+  "id": 17,
+  "name_ar": "الإسراء",
+  "name_en": "Al-Isra",
+  "ayahs": 111,
+  "type": "makki",
+  "file": "017.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/017.mp3"
+ },
+ {
+  "id": 18,
+  "name_ar": "الكهف",
+  "name_en": "Al-Kahf",
+  "ayahs": 110,
+  "type": "makki",
+  "file": "018.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/018.mp3"
+ },
+ {
+  "id": 19,
+  "name_ar": "مريم",
+  "name_en": "Maryam",
+  "ayahs": 98,
+  "type": "makki",
+  "file": "019.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/019.mp3"
+ },
+ {
+  "id": 20,
+  "name_ar": "طه",
+  "name_en": "Ta-Ha",
+  "ayahs": 135,
+  "type": "makki",
+  "file": "020.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/020.mp3"
+ },
+ {
+  "id": 21,
+  "name_ar": "الأنبياء",
+  "name_en": "Al-Anbiya",
+  "ayahs": 112,
+  "type": "makki",
+  "file": "021.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/021.mp3"
+ },
+ {
+  "id": 22,
+  "name_ar": "الحج",
+  "name_en": "Al-Hajj",
+  "ayahs": 78,
+  "type": "madani",
+  "file": "022.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/022.mp3"
+ },
+ {
+  "id": 23,
+  "name_ar": "المؤمنون",
+  "name_en": "Al-Mu'minun",
+  "ayahs": 118,
+  "type": "makki",
+  "file": "023.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/023.mp3"
+ },
+ {
+  "id": 24,
+  "name_ar": "النور",
+  "name_en": "An-Nur",
+  "ayahs": 64,
+  "type": "madani",
+  "file": "024.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/024.mp3"
+ },
+ {
+  "id": 25,
+  "name_ar": "الفرقان",
+  "name_en": "Al-Furqan",
+  "ayahs": 77,
+  "type": "makki",
+  "file": "025.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/025.mp3"
+ },
+ {
+  "id": 26,
+  "name_ar": "الشعراء",
+  "name_en": "Ash-Shu'ara",
+  "ayahs": 227,
+  "type": "makki",
+  "file": "026.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/026.mp3"
+ },
+ {
+  "id": 27,
+  "name_ar": "النمل",
+  "name_en": "An-Naml",
+  "ayahs": 93,
+  "type": "makki",
+  "file": "027.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/027.mp3"
+ },
+ {
+  "id": 28,
+  "name_ar": "القصص",
+  "name_en": "Al-Qasas",
+  "ayahs": 88,
+  "type": "makki",
+  "file": "028.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/028.mp3"
+ },
+ {
+  "id": 29,
+  "name_ar": "العنكبوت",
+  "name_en": "Al-Ankabut",
+  "ayahs": 69,
+  "type": "makki",
+  "file": "029.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/029.mp3"
+ },
+ {
+  "id": 30,
+  "name_ar": "الروم",
+  "name_en": "Ar-Rum",
+  "ayahs": 60,
+  "type": "makki",
+  "file": "030.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/030.mp3"
+ },
+ {
+  "id": 31,
+  "name_ar": "لقمان",
+  "name_en": "Luqman",
+  "ayahs": 34,
+  "type": "makki",
+  "file": "031.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/031.mp3"
+ },
+ {
+  "id": 32,
+  "name_ar": "السجدة",
+  "name_en": "As-Sajdah",
+  "ayahs": 30,
+  "type": "makki",
+  "file": "032.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/032.mp3"
+ },
+ {
+  "id": 33,
+  "name_ar": "الأحزاب",
+  "name_en": "Al-Ahzab",
+  "ayahs": 73,
+  "type": "madani",
+  "file": "033.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/033.mp3"
+ },
+ {
+  "id": 34,
+  "name_ar": "سبأ",
+  "name_en": "Saba",
+  "ayahs": 54,
+  "type": "makki",
+  "file": "034.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/034.mp3"
+ },
+ {
+  "id": 35,
+  "name_ar": "فاطر",
+  "name_en": "Fatir",
+  "ayahs": 45,
+  "type": "makki",
+  "file": "035.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/035.mp3"
+ },
+ {
+  "id": 36,
+  "name_ar": "يس",
+  "name_en": "Ya-Sin",
+  "ayahs": 83,
+  "type": "makki",
+  "file": "036.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/036.mp3"
+ },
+ {
+  "id": 37,
+  "name_ar": "الصافات",
+  "name_en": "As-Saffat",
+  "ayahs": 182,
+  "type": "makki",
+  "file": "037.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/037.mp3"
+ },
+ {
+  "id": 38,
+  "name_ar": "ص",
+  "name_en": "Sad",
+  "ayahs": 88,
+  "type": "makki",
+  "file": "038.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/038.mp3"
+ },
+ {
+  "id": 39,
+  "name_ar": "الزمر",
+  "name_en": "Az-Zumar",
+  "ayahs": 75,
+  "type": "makki",
+  "file": "039.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/039.mp3"
+ },
+ {
+  "id": 40,
+  "name_ar": "غافر",
+  "name_en": "Ghafir",
+  "ayahs": 85,
+  "type": "makki",
+  "file": "040.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/040.mp3"
+ },
+ {
+  "id": 41,
+  "name_ar": "فصلت",
+  "name_en": "Fussilat",
+  "ayahs": 54,
+  "type": "makki",
+  "file": "041.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/041.mp3"
+ },
+ {
+  "id": 42,
+  "name_ar": "الشورى",
+  "name_en": "Ash-Shura",
+  "ayahs": 53,
+  "type": "makki",
+  "file": "042.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/042.mp3"
+ },
+ {
+  "id": 43,
+  "name_ar": "الزخرف",
+  "name_en": "Az-Zukhruf",
+  "ayahs": 89,
+  "type": "makki",
+  "file": "043.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/043.mp3"
+ },
+ {
+  "id": 44,
+  "name_ar": "الدخان",
+  "name_en": "Ad-Dukhan",
+  "ayahs": 59,
+  "type": "makki",
+  "file": "044.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/044.mp3"
+ },
+ {
+  "id": 45,
+  "name_ar": "الجاثية",
+  "name_en": "Al-Jathiyah",
+  "ayahs": 37,
+  "type": "makki",
+  "file": "045.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/045.mp3"
+ },
+ {
+  "id": 46,
+  "name_ar": "الأحقاف",
+  "name_en": "Al-Ahqaf",
+  "ayahs": 35,
+  "type": "makki",
+  "file": "046.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/046.mp3"
+ },
+ {
+  "id": 47,
+  "name_ar": "محمد",
+  "name_en": "Muhammad",
+  "ayahs": 38,
+  "type": "madani",
+  "file": "047.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/047.mp3"
+ },
+ {
+  "id": 48,
+  "name_ar": "الفتح",
+  "name_en": "Al-Fath",
+  "ayahs": 29,
+  "type": "madani",
+  "file": "048.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/048.mp3"
+ },
+ {
+  "id": 49,
+  "name_ar": "الحجرات",
+  "name_en": "Al-Hujurat",
+  "ayahs": 18,
+  "type": "madani",
+  "file": "049.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/049.mp3"
+ },
+ {
+  "id": 50,
+  "name_ar": "ق",
+  "name_en": "Qaf",
+  "ayahs": 45,
+  "type": "makki",
+  "file": "050.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/050.mp3"
+ },
+ {
+  "id": 51,
+  "name_ar": "الذاريات",
+  "name_en": "Adh-Dhariyat",
+  "ayahs": 60,
+  "type": "makki",
+  "file": "051.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/051.mp3"
+ },
+ {
+  "id": 52,
+  "name_ar": "الطور",
+  "name_en": "At-Tur",
+  "ayahs": 49,
+  "type": "makki",
+  "file": "052.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/052.mp3"
+ },
+ {
+  "id": 53,
+  "name_ar": "النجم",
+  "name_en": "An-Najm",
+  "ayahs": 62,
+  "type": "makki",
+  "file": "053.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/053.mp3"
+ },
+ {
+  "id": 54,
+  "name_ar": "القمر",
+  "name_en": "Al-Qamar",
+  "ayahs": 55,
+  "type": "makki",
+  "file": "054.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/054.mp3"
+ },
+ {
+  "id": 55,
+  "name_ar": "الرحمن",
+  "name_en": "Ar-Rahman",
+  "ayahs": 78,
+  "type": "madani",
+  "file": "055.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/055.mp3"
+ },
+ {
+  "id": 56,
+  "name_ar": "الواقعة",
+  "name_en": "Al-Waqi'ah",
+  "ayahs": 96,
+  "type": "makki",
+  "file": "056.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/056.mp3"
+ },
+ {
+  "id": 57,
+  "name_ar": "الحديد",
+  "name_en": "Al-Hadid",
+  "ayahs": 29,
+  "type": "madani",
+  "file": "057.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/057.mp3"
+ },
+ {
+  "id": 58,
+  "name_ar": "المجادلة",
+  "name_en": "Al-Mujadila",
+  "ayahs": 22,
+  "type": "madani",
+  "file": "058.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/058.mp3"
+ },
+ {
+  "id": 59,
+  "name_ar": "الحشر",
+  "name_en": "Al-Hashr",
+  "ayahs": 24,
+  "type": "madani",
+  "file": "059.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/059.mp3"
+ },
+ {
+  "id": 60,
+  "name_ar": "الممتحنة",
+  "name_en": "Al-Mumtahanah",
+  "ayahs": 13,
+  "type": "madani",
+  "file": "060.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/060.mp3"
+ },
+ {
+  "id": 61,
+  "name_ar": "الصف",
+  "name_en": "As-Saff",
+  "ayahs": 14,
+  "type": "madani",
+  "file": "061.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/061.mp3"
+ },
+ {
+  "id": 62,
+  "name_ar": "الجمعة",
+  "name_en": "Al-Jumu'ah",
+  "ayahs": 11,
+  "type": "madani",
+  "file": "062.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/062.mp3"
+ },
+ {
+  "id": 63,
+  "name_ar": "المنافقون",
+  "name_en": "Al-Munafiqun",
+  "ayahs": 11,
+  "type": "madani",
+  "file": "063.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/063.mp3"
+ },
+ {
+  "id": 64,
+  "name_ar": "التغابن",
+  "name_en": "At-Taghabun",
+  "ayahs": 18,
+  "type": "madani",
+  "file": "064.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/064.mp3"
+ },
+ {
+  "id": 65,
+  "name_ar": "الطلاق",
+  "name_en": "At-Talaq",
+  "ayahs": 12,
+  "type": "madani",
+  "file": "065.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/065.mp3"
+ },
+ {
+  "id": 66,
+  "name_ar": "التحريم",
+  "name_en": "At-Tahrim",
+  "ayahs": 12,
+  "type": "madani",
+  "file": "066.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/066.mp3"
+ },
+ {
+  "id": 67,
+  "name_ar": "الملك",
+  "name_en": "Al-Mulk",
+  "ayahs": 30,
+  "type": "makki",
+  "file": "067.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/067.mp3"
+ },
+ {
+  "id": 68,
+  "name_ar": "القلم",
+  "name_en": "Al-Qalam",
+  "ayahs": 52,
+  "type": "makki",
+  "file": "068.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/068.mp3"
+ },
+ {
+  "id": 69,
+  "name_ar": "الحاقة",
+  "name_en": "Al-Haqqah",
+  "ayahs": 52,
+  "type": "makki",
+  "file": "069.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/069.mp3"
+ },
+ {
+  "id": 70,
+  "name_ar": "المعارج",
+  "name_en": "Al-Ma'arij",
+  "ayahs": 44,
+  "type": "makki",
+  "file": "070.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/070.mp3"
+ },
+ {
+  "id": 71,
+  "name_ar": "نوح",
+  "name_en": "Nuh",
+  "ayahs": 28,
+  "type": "makki",
+  "file": "071.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/071.mp3"
+ },
+ {
+  "id": 72,
+  "name_ar": "الجن",
+  "name_en": "Al-Jinn",
+  "ayahs": 28,
+  "type": "makki",
+  "file": "072.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/072.mp3"
+ },
+ {
+  "id": 73,
+  "name_ar": "المزمل",
+  "name_en": "Al-Muzzammil",
+  "ayahs": 20,
+  "type": "makki",
+  "file": "073.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/073.mp3"
+ },
+ {
+  "id": 74,
+  "name_ar": "المدثر",
+  "name_en": "Al-Muddaththir",
+  "ayahs": 56,
+  "type": "makki",
+  "file": "074.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/074.mp3"
+ },
+ {
+  "id": 75,
+  "name_ar": "القيامة",
+  "name_en": "Al-Qiyamah",
+  "ayahs": 40,
+  "type": "makki",
+  "file": "075.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/075.mp3"
+ },
+ {
+  "id": 76,
+  "name_ar": "الإنسان",
+  "name_en": "Al-Insan",
+  "ayahs": 31,
+  "type": "madani",
+  "file": "076.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/076.mp3"
+ },
+ {
+  "id": 77,
+  "name_ar": "المرسلات",
+  "name_en": "Al-Mursalat",
+  "ayahs": 50,
+  "type": "makki",
+  "file": "077.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/077.mp3"
+ },
+ {
+  "id": 78,
+  "name_ar": "النبأ",
+  "name_en": "An-Naba",
+  "ayahs": 40,
+  "type": "makki",
+  "file": "078.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/078.mp3"
+ },
+ {
+  "id": 79,
+  "name_ar": "النازعات",
+  "name_en": "An-Nazi'at",
+  "ayahs": 46,
+  "type": "makki",
+  "file": "079.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/079.mp3"
+ },
+ {
+  "id": 80,
+  "name_ar": "عبس",
+  "name_en": "Abasa",
+  "ayahs": 42,
+  "type": "makki",
+  "file": "080.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/080.mp3"
+ },
+ {
+  "id": 81,
+  "name_ar": "التكوير",
+  "name_en": "At-Takwir",
+  "ayahs": 29,
+  "type": "makki",
+  "file": "081.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/081.mp3"
+ },
+ {
+  "id": 82,
+  "name_ar": "الانفطار",
+  "name_en": "Al-Infitar",
+  "ayahs": 19,
+  "type": "makki",
+  "file": "082.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/082.mp3"
+ },
+ {
+  "id": 83,
+  "name_ar": "المطففين",
+  "name_en": "Al-Mutaffifin",
+  "ayahs": 36,
+  "type": "makki",
+  "file": "083.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/083.mp3"
+ },
+ {
+  "id": 84,
+  "name_ar": "الانشقاق",
+  "name_en": "Al-Inshiqaq",
+  "ayahs": 25,
+  "type": "makki",
+  "file": "084.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/084.mp3"
+ },
+ {
+  "id": 85,
+  "name_ar": "البروج",
+  "name_en": "Al-Buruj",
+  "ayahs": 22,
+  "type": "makki",
+  "file": "085.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/085.mp3"
+ },
+ {
+  "id": 86,
+  "name_ar": "الطارق",
+  "name_en": "At-Tariq",
+  "ayahs": 17,
+  "type": "makki",
+  "file": "086.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/086.mp3"
+ },
+ {
+  "id": 87,
+  "name_ar": "الأعلى",
+  "name_en": "Al-A'la",
+  "ayahs": 19,
+  "type": "makki",
+  "file": "087.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/087.mp3"
+ },
+ {
+  "id": 88,
+  "name_ar": "الغاشية",
+  "name_en": "Al-Ghashiyah",
+  "ayahs": 26,
+  "type": "makki",
+  "file": "088.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/088.mp3"
+ },
+ {
+  "id": 89,
+  "name_ar": "الفجر",
+  "name_en": "Al-Fajr",
+  "ayahs": 30,
+  "type": "makki",
+  "file": "089.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/089.mp3"
+ },
+ {
+  "id": 90,
+  "name_ar": "البلد",
+  "name_en": "Al-Balad",
+  "ayahs": 20,
+  "type": "makki",
+  "file": "090.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/090.mp3"
+ },
+ {
+  "id": 91,
+  "name_ar": "الشمس",
+  "name_en": "Ash-Shams",
+  "ayahs": 15,
+  "type": "makki",
+  "file": "091.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/091.mp3"
+ },
+ {
+  "id": 92,
+  "name_ar": "الليل",
+  "name_en": "Al-Layl",
+  "ayahs": 21,
+  "type": "makki",
+  "file": "092.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/092.mp3"
+ },
+ {
+  "id": 93,
+  "name_ar": "الضحى",
+  "name_en": "Ad-Duha",
+  "ayahs": 11,
+  "type": "makki",
+  "file": "093.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/093.mp3"
+ },
+ {
+  "id": 94,
+  "name_ar": "الشرح",
+  "name_en": "Ash-Sharh",
+  "ayahs": 8,
+  "type": "makki",
+  "file": "094.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/094.mp3"
+ },
+ {
+  "id": 95,
+  "name_ar": "التين",
+  "name_en": "At-Tin",
+  "ayahs": 8,
+  "type": "makki",
+  "file": "095.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/095.mp3"
+ },
+ {
+  "id": 96,
+  "name_ar": "العلق",
+  "name_en": "Al-Alaq",
+  "ayahs": 19,
+  "type": "makki",
+  "file": "096.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/096.mp3"
+ },
+ {
+  "id": 97,
+  "name_ar": "القدر",
+  "name_en": "Al-Qadr",
+  "ayahs": 5,
+  "type": "makki",
+  "file": "097.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/097.mp3"
+ },
+ {
+  "id": 98,
+  "name_ar": "البينة",
+  "name_en": "Al-Bayyinah",
+  "ayahs": 8,
+  "type": "madani",
+  "file": "098.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/098.mp3"
+ },
+ {
+  "id": 99,
+  "name_ar": "الزلزلة",
+  "name_en": "Az-Zalzalah",
+  "ayahs": 8,
+  "type": "madani",
+  "file": "099.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/099.mp3"
+ },
+ {
+  "id": 100,
+  "name_ar": "العاديات",
+  "name_en": "Al-Adiyat",
+  "ayahs": 11,
+  "type": "makki",
+  "file": "100.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/100.mp3"
+ },
+ {
+  "id": 101,
+  "name_ar": "القارعة",
+  "name_en": "Al-Qari'ah",
+  "ayahs": 11,
+  "type": "makki",
+  "file": "101.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/101.mp3"
+ },
+ {
+  "id": 102,
+  "name_ar": "التكاثر",
+  "name_en": "At-Takathur",
+  "ayahs": 8,
+  "type": "makki",
+  "file": "102.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/102.mp3"
+ },
+ {
+  "id": 103,
+  "name_ar": "العصر",
+  "name_en": "Al-Asr",
+  "ayahs": 3,
+  "type": "makki",
+  "file": "103.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/103.mp3"
+ },
+ {
+  "id": 104,
+  "name_ar": "الهمزة",
+  "name_en": "Al-Humazah",
+  "ayahs": 9,
+  "type": "makki",
+  "file": "104.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/104.mp3"
+ },
+ {
+  "id": 105,
+  "name_ar": "الفيل",
+  "name_en": "Al-Fil",
+  "ayahs": 5,
+  "type": "makki",
+  "file": "105.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/105.mp3"
+ },
+ {
+  "id": 106,
+  "name_ar": "قريش",
+  "name_en": "Quraysh",
+  "ayahs": 4,
+  "type": "makki",
+  "file": "106.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/106.mp3"
+ },
+ {
+  "id": 107,
+  "name_ar": "الماعون",
+  "name_en": "Al-Ma'un",
+  "ayahs": 7,
+  "type": "makki",
+  "file": "107.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/107.mp3"
+ },
+ {
+  "id": 108,
+  "name_ar": "الكوثر",
+  "name_en": "Al-Kawthar",
+  "ayahs": 3,
+  "type": "makki",
+  "file": "108.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/108.mp3"
+ },
+ {
+  "id": 109,
+  "name_ar": "الكافرون",
+  "name_en": "Al-Kafirun",
+  "ayahs": 6,
+  "type": "makki",
+  "file": "109.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/109.mp3"
+ },
+ {
+  "id": 110,
+  "name_ar": "النصر",
+  "name_en": "An-Nasr",
+  "ayahs": 3,
+  "type": "madani",
+  "file": "110.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/110.mp3"
+ },
+ {
+  "id": 111,
+  "name_ar": "المسد",
+  "name_en": "Al-Masad",
+  "ayahs": 5,
+  "type": "makki",
+  "file": "111.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/111.mp3"
+ },
+ {
+  "id": 112,
+  "name_ar": "الإخلاص",
+  "name_en": "Al-Ikhlas",
+  "ayahs": 4,
+  "type": "makki",
+  "file": "112.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/112.mp3"
+ },
+ {
+  "id": 113,
+  "name_ar": "الفلق",
+  "name_en": "Al-Falaq",
+  "ayahs": 5,
+  "type": "makki",
+  "file": "113.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/113.mp3"
+ },
+ {
+  "id": 114,
+  "name_ar": "الناس",
+  "name_en": "An-Nas",
+  "ayahs": 6,
+  "type": "makki",
+  "file": "114.mp3",
+  "audio_url": "https://www.el-hosary.com/Elmojawed/114.mp3"
+ }
+]
