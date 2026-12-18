@@ -44,7 +44,15 @@ function sectionLink(html, base) {
   const urls = new Set(mp3Links(home.html, home.url));
 
   const page = await get(sectionLink(home.html, home.url));
-  console.log('section page:', page.url);
+  console.log('section page:', page.url, 'html length:', page.html.length);
+  if (process.env.DEBUG_HTML || !mp3Links(page.html, page.url).length) {
+    const h = page.html, i = h.search(/mp3/i);
+    console.log('title:', (h.match(/<title>([^<]*)/i) || [])[1]);
+    console.log('mp3 mentions:', (h.match(/mp3/gi) || []).length, '| <a> tags:', (h.match(/<a\s/gi) || []).length, '| <audio>:', (h.match(/<audio/gi) || []).length, '| <script>:', (h.match(/<script/gi) || []).length, '| <iframe>:', (h.match(/<iframe/gi) || []).length);
+    console.log('first mp3 context:', i < 0 ? 'none' : h.slice(Math.max(0, i - 200), i + 200).replace(/\s+/g, ' '));
+    console.log('body start:', h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '').replace(/\s+/g, ' ').slice(0, 600));
+    console.log('hrefs sample:', [...h.matchAll(/href\s*=\s*["']([^"']+)["']/gi)].slice(0, 40).map((m) => m[1]).join(' | '));
+  }
   mp3Links(page.html, page.url).forEach((u) => urls.add(u));
 
   // unique by lower-cased URL without the www. prefix
