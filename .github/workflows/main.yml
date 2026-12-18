@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - name: Scrape (retries: the site sometimes answers without links)
+      - name: Scrape with retries
         run: for i in 1 2 3; do node scraper.js && break; echo "retry $i"; sleep 20; [ $i = 3 ] && exit 1; done
       - name: Commit api.json
         run: |
