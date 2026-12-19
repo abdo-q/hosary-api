@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "count": 14,
+  "items": [
+    {
+      "id": 1,
+      "title": "Clip 01",
+      "duration_sec": 102.3,
+      "video": "video/01.mp4",
+      "audio": "audio/01.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Clip 02",
+      "duration_sec": 136.2,
+      "video": "video/02.mp4",
+      "audio": "audio/02.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Clip 03",
+      "duration_sec": 29.2,
+      "video": "video/03.mp4",
+      "audio": "audio/03.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Clip 04",
+      "duration_sec": 37.9,
+      "video": "video/04.mp4",
+      "audio": "audio/04.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Clip 05",
+      "duration_sec": 68.1,
+      "video": "video/05.mp4",
+      "audio": "audio/05.mp3"
+    },
+    {
+      "id": 6,
+      "title": "Clip 06",
+      "duration_sec": 289.0,
+      "video": "video/06.mp4",
+      "audio": "audio/06.mp3"
+    },
+    {
+      "id": 7,
+      "title": "Clip 07",
+      "duration_sec": 68.0,
+      "video": "video/07.mp4",
+      "audio": "audio/07.mp3"
+    },
+    {
+      "id": 8,
+      "title": "Clip 08",
+      "duration_sec": 40.4,
+      "video": "video/08.mp4",
+      "audio": "audio/08.mp3"
+    },
+    {
+      "id": 9,
+      "title": "Clip 09",
+      "duration_sec": 55.1,
+      "video": "video/09.mp4",
+      "audio": "audio/09.mp3"
+    },
+    {
+      "id": 10,
+      "title": "Clip 10",
+      "duration_sec": 128.7,
+      "video": "video/10.mp4",
+      "audio": "audio/10.mp3"
+    },
+    {
+      "id": 11,
+      "title": "Clip 11",
+      "duration_sec": 37.3,
+      "video": "video/11.mp4",
+      "audio": "audio/11.mp3"
+    },
+    {
+      "id": 12,
+      "title": "Clip 12",
+      "duration_sec": 49.1,
+      "video": "video/12.mp4",
+      "audio": "audio/12.mp3"
+    },
+    {
+      "id": 13,
+      "title": "Clip 13",
+      "duration_sec": 15.8,
+      "video": "video/13.mp4",
+      "audio": "audio/13.mp3"
+    },
+    {
+      "id": 14,
+      "title": "Clip 14",
+      "duration_sec": 37.8,
+      "video": "video/14.mp4",
+      "audio": "audio/14.mp3"
+    }
+  ]
+}
